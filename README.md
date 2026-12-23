@@ -1,6 +1,5 @@
 # Final Cloud Database Project: Game Studio Inventory and Restock Tracker
-
-> Draft verification status: The outputs below are expected from the synthetic seed dataset. Before submission, run the setup and queries in Supabase, compare the actual results, and update this statement. The recovery procedure is a plan, not a claim of a completed backup or restore.
+By Melvin Maya
 
 ## Purpose and platform
 
